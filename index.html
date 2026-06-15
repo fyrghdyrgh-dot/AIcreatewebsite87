@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>台湾服务器租用 | 台湾云主机 | 中华电信直连原生IP - 1BGP</title>
+    <meta name="description" content="专业提供台湾服务器租用、台湾云服务器。依托台北顶级机房，接入中华电信直连骨干网。提供纯净原生IP，解锁台服游戏、流媒体及本土电商，极速稳定。">
+    <meta name="keywords" content="台湾服务器, 台湾云主机, 台湾物理机, 中华电信, 台湾原生IP, 台服游戏服务器">
+    
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 引入图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- 自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#7c3aed', // 电竞紫 (契合台服游戏出海、科技感)
+                        secondary: '#ec4899', // 霓虹粉 (作为强调色)
+                        darkbg: '#09090b',
+                        cardbg: '#18181b'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(9, 9, 11, 0.8), rgba(9, 9, 11, 0.95)), url('https://images.unsplash.com/photo-1552993873-0aa188d374ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+            /* 台北夜景/霓虹街道风格背景 */
+        }
+        .card-hover {
+            transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 0 25px rgba(124, 58, 237, 0.2);
+        }
+        /* 游戏风切角边框效果 */
+        .cyber-border {
+            clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-darkbg font-sans text-gray-300">
+
+    <!-- 顶部信息栏 -->
+    <div class="bg-black text-gray-400 text-xs py-2 border-b border-gray-800">
+        <div class="container mx-auto px-4 flex flex-wrap justify-between items-center max-w-7xl">
+            <div class="flex space-x-6 items-center">
+                <span><i class="fa-solid fa-phone mr-2 text-primary"></i>+1 (256) 7331188</span>
+                <span><i class="fa-regular fa-envelope mr-2 text-primary"></i>support@1bgp.com</span>
+            </div>
+            <div class="flex space-x-4 mt-2 sm:mt-0 items-center">
+                <a href="https://t.me/twbyte_tom" target="_blank" class="hover:text-white transition"><i class="fa-brands fa-telegram mr-1 text-primary"></i>TG 客服支持</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 主导航栏 -->
+    <header class="bg-darkbg text-white sticky top-0 z-50 border-b border-gray-800/60 backdrop-blur-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center max-w-7xl">
+            <!-- Logo区 -->
+            <a href="https://www.1bgp.com/" class="text-3xl font-black tracking-widest text-white mr-8 italic">
+                1BGP<span class="text-primary">.</span>
+            </a>
+            
+            <!-- 导航链接 -->
+            <nav class="hidden md:flex flex-1 justify-center space-x-10 font-bold text-[14px] uppercase tracking-wider">
+                <a href="https://www.1bgp.com/" class="text-primary border-b-2 border-primary pb-1">首 页</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">台湾云主机</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">独立物理机</a>
+                <a href="https://www.1bgp.com/index/server/" class="hover:text-primary transition pb-1 border-b-2 border-transparent hover:border-primary">高防专区</a>
+                <a href="https://www.1bgp.com/index/server/" class="text-secondary hover:text-white transition pb-1 flex items-center">
+                    <i class="fa-solid fa-fire mr-1"></i> 特惠活动
+                </a>
+            </nav>
+            
+            <!-- 登录/注册/CTA按钮区 -->
+            <div class="hidden md:flex items-center space-x-4 ml-8">
+                <a href="https://www.1bgp.com/user/index/login.html" class="text-gray-400 hover:text-white font-medium transition">
+                    登录
+                </a>
+                <span class="text-gray-700">|</span>
+                <a href="https://www.1bgp.com/user/index/register.html" class="text-gray-400 hover:text-white font-medium transition">
+                    注册
+                </a>
+                <a href="https://www.1bgp.com/index/server/" class="bg-primary hover:bg-purple-600 text-white px-6 py-2 cyber-border font-bold transition ml-4 uppercase text-sm">
+                    进入控制台
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 (电竞风/极客风) -->
+    <section class="hero-bg py-24 md:py-32 relative">
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <div class="inline-block border border-primary/50 bg-primary/10 text-primary px-4 py-1 rounded-full text-sm font-bold mb-6 tracking-widest backdrop-blur-sm">
+                TAIWAN DATA CENTER
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black text-white mb-6 tracking-tight">
+                极速直连 <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">中华电信</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl mx-auto font-medium">
+                专为台服游戏加速、流媒体解锁及跨境电商打造。提供 100% 纯净台湾原生 IP，告别绕路与高延迟，畅享极客级网络体验。
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="https://www.1bgp.com/index/server/" class="bg-primary hover:bg-purple-600 text-white px-8 py-3.5 cyber-border text-lg font-bold transition flex items-center">
+                    <i class="fa-solid fa-rocket mr-2"></i> 立即部署节点
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 数据优势模块 (深色网格卡片) -->
+    <section class="py-12 bg-black border-y border-gray-800">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="bg-cardbg p-6 border border-gray-800 rounded-lg text-center hover:border-primary transition">
+                    <div class="text-3xl font-black text-white mb-1">~35<span class="text-lg text-primary">ms</span></div>
+                    <div class="text-gray-500 text-sm font-bold">沿海直连超低延迟</div>
+                </div>
+                <div class="bg-cardbg p-6 border border-gray-800 rounded-lg text-center hover:border-primary transition">
+                    <div class="text-3xl font-black text-white mb-1">100<span class="text-lg text-primary">%</span></div>
+                    <div class="text-gray-500 text-sm font-bold">台湾原生 IP 覆盖</div>
+                </div>
+                <div class="bg-cardbg p-6 border border-gray-800 rounded-lg text-center hover:border-primary transition">
+                    <div class="text-3xl font-black text-white mb-1">BGP<span class="text-lg text-primary">网</span></div>
+                    <div class="text-gray-500 text-sm font-bold">多线智能路由优化</div>
+                </div>
+                <div class="bg-cardbg p-6 border border-gray-800 rounded-lg text-center hover:border-primary transition">
+                    <div class="text-3xl font-black text-white mb-1">99.9<span class="text-lg text-primary">%</span></div>
+                    <div class="text-gray-500 text-sm font-bold">SLA 在线率保证</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 台湾服务器产品矩阵 (霓虹暗黑卡片) -->
+    <section class="py-24 bg-darkbg">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-black text-white mb-4">台湾精品服务器</h2>
+                <p class="text-gray-500">透明定价，支持多种配置灵活升级，全面助力您的台服业务</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 卡片 1 -->
+                <div class="bg-cardbg border border-gray-800 rounded-xl p-8 card-hover relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-primary/10 to-transparent opacity-0 group-hover:opacity-100 transition rounded-xl"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">台湾云服务器 (VPS)</h3>
+                    <p class="text-gray-500 text-sm mb-6">适合跨境电商 / 个人站长测试</p>
+                    <div class="mb-8">
+                        <span class="text-4xl font-black text-primary">¥ 45</span><span class="text-gray-500">/月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-400 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 2 vCPU 强劲算力</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 2 GB 高速内存</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 40GB NVMe SSD</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 10Mbps 中华电信直连</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 独立台湾原生 IP</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full border border-primary text-primary hover:bg-primary hover:text-white text-center py-3 cyber-border font-bold transition">立即开通</a>
+                </div>
+
+                <!-- 卡片 2 (主推) -->
+                <div class="bg-cardbg border-2 border-primary rounded-xl p-8 card-hover relative transform md:-translate-y-4">
+                    <div class="absolute top-0 right-0 bg-primary text-white text-xs font-bold px-3 py-1 rounded-bl-lg">游戏运营首选</div>
+                    <h3 class="text-xl font-bold text-white mb-2">台湾独立物理机</h3>
+                    <p class="text-primary/80 text-sm mb-6">适合台服游戏服务端 / 高并发应用</p>
+                    <div class="mb-8">
+                        <span class="text-4xl font-black text-white">¥ 799</span><span class="text-gray-500">/月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-300 text-sm">
+                        <li><i class="fa-solid fa-check text-secondary mr-2"></i> E5-2680 v4 (14核28线程)</li>
+                        <li><i class="fa-solid fa-check text-secondary mr-2"></i> 32 GB DDR4 内存</li>
+                        <li><i class="fa-solid fa-check text-secondary mr-2"></i> 1TB SSD 企业级硬盘</li>
+                        <li><i class="fa-solid fa-check text-secondary mr-2"></i> 20Mbps 独享 BGP 带宽</li>
+                        <li><i class="fa-solid fa-check text-secondary mr-2"></i> 3 个独立原生 IPv4</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full bg-primary hover:bg-purple-600 text-white text-center py-3 cyber-border font-bold transition shadow-[0_0_15px_rgba(124,58,237,0.4)]">立即部署配置</a>
+                </div>
+
+                <!-- 卡片 3 -->
+                <div class="bg-cardbg border border-gray-800 rounded-xl p-8 card-hover relative group">
+                    <div class="absolute inset-0 bg-gradient-to-b from-secondary/10 to-transparent opacity-0 group-hover:opacity-100 transition rounded-xl"></div>
+                    <h3 class="text-xl font-bold text-white mb-2">台湾站群/多IP服务器</h3>
+                    <p class="text-gray-500 text-sm mb-6">适合 SEO 矩阵 / 跨境多店铺运营</p>
+                    <div class="mb-8">
+                        <span class="text-4xl font-black text-secondary">¥ 1299</span><span class="text-gray-500">/月起</span>
+                    </div>
+                    <ul class="space-y-4 mb-8 text-gray-400 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 双路 E5 高性能处理器</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 64 GB DDR4 内存</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 提供 4个不同 C段 IP</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 高达 125 个独立 IP</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i> 防关联底层隔离优化</li>
+                    </ul>
+                    <a href="https://www.1bgp.com/index/server/" class="block w-full border border-gray-600 text-gray-300 hover:border-white hover:text-white text-center py-3 cyber-border font-bold transition">查看方案详情</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO 资讯引流区 (暗黑极简列表) -->
+    <section class="py-20 bg-black border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex justify-between items-end mb-10">
+                <div>
+                    <h2 class="text-3xl font-black text-white mb-2">台湾服务器技术与实战库</h2>
+                    <p class="text-gray-500">深入探讨台服游戏加速、原生 IP 鉴别及中华电信线路优化</p>
+                </div>
+                <a href="https://www.1bgp.com/" class="hidden md:block text-primary hover:text-white transition font-bold">所有文章 &rarr;</a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <a href="https://www.1bgp.com/" class="bg-cardbg p-6 border border-gray-800 hover:border-primary transition group rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-3 group-hover:text-primary transition">为什么运营 Shopee 台湾站/Line TV 必须使用台湾原生 IP？</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">许多跨境卖家在运营本土平台时频繁被封号，核心在于使用了广播 IP。本文教你如何通过 ASN 查询辨别真正的台湾原生 IP (Native IP)...</p>
+                </a>
+                
+                <a href="https://www.1bgp.com/" class="bg-cardbg p-6 border border-gray-800 hover:border-primary transition group rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-3 group-hover:text-primary transition">深度测评：中华电信直连与普通国际 BGP 线路到大陆的延迟差异</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">选择台湾服务器时，“中华电信”是绕不开的词。通过实测福建、广东及内陆节点的 Ping 值与丢包率，揭秘为什么优质业务离不开直连骨干网...</p>
+                </a>
+
+                <a href="https://www.1bgp.com/" class="bg-cardbg p-6 border border-gray-800 hover:border-primary transition group rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-3 group-hover:text-primary transition">台服游戏代理与私服搭建：服务器 CPU 主频与网络架构的选择</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">针对 MMORPG 等高并发游戏，单核主频比核心数更重要。结合台湾物理机的高主频实例，为您讲解如何搭建丝滑无卡顿的台服游戏环境...</p>
+                </a>
+
+                <a href="https://www.1bgp.com/" class="bg-cardbg p-6 border border-gray-800 hover:border-primary transition group rounded-lg">
+                    <h3 class="text-lg font-bold text-white mb-3 group-hover:text-primary transition">台湾站群服务器多 IP 方案，如何实现 SEO 泛站群的最优隔离？</h3>
+                    <p class="text-gray-400 text-sm line-clamp-2">提供多达 125 个甚至更多独立 IP 的台湾站群服务器，是建立庞大繁体中文 SEO 矩阵的利器。本文分享如何利用多 C 段避免搜索引擎连带惩罚...</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部页脚 -->
+    <footer class="bg-darkbg text-gray-500 py-12 border-t border-gray-800">
+        <div class="container mx-auto px-4 max-w-7xl">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0 text-center md:text-left">
+                    <a href="https://www.1bgp.com/" class="text-2xl font-black text-white italic mb-2 block">1BGP<span class="text-primary">.</span></a>
+                    <p class="text-sm">专业亚太数据中心服务商，深耕台湾机房资源，赋能出海业务。</p>
+                </div>
+                <div class="flex space-x-6 text-sm font-bold">
+                    <a href="https://www.1bgp.com/index/server/" class="hover:text-white transition">台湾云主机</a>
+                    <a href="https://www.1bgp.com/index/server/" class="hover:text-white transition">独立服务器</a>
+                    <a href="https://www.1bgp.com/user/index/login.html" class="hover:text-white transition">控制台登录</a>
+                    <a href="https://t.me/twbyte_tom" target="_blank" class="hover:text-primary transition">TG 售后支持</a>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-800 text-center text-xs">
+                &copy; 2026 OneBGP. All Rights Reserved. 
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
